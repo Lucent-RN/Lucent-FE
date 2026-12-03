@@ -627,7 +627,7 @@
           "Calendar data: calendar names and the events in them (title, description, location, start and end time, attendees, meeting link, availability). They come from the calendars on your device, if you allow calendar access, and from iCal feeds you add.",
           "iCal feed links: the secret address you paste is stored encrypted and is never shown back to you or to anyone else.",
           "Preferences: working days and hours, buffer between meetings, default reminder and time zone.",
-          "AI assistant: the messages you type and the calendar details needed to answer them.",
+          "AI assistant (optional, only after you agree): the messages you type, and when the assistant needs your schedule, the title, time, location and calendar name of the events involved. These are sent to Google's Gemini API; see \"The AI assistant\" below.",
           "Technical data: a sign-in session token. We do not collect advertising identifiers and we do not use analytics or tracking SDKs."
         ]
       },
@@ -643,7 +643,7 @@
           "To show your calendars in one timeline on the phone and on the web.",
           "To detect overlaps, tight gaps and events outside your working hours, and to suggest better times.",
           "To schedule reminders and show the home-screen widget.",
-          "To answer your questions in the AI assistant.",
+          "To answer your questions in the AI assistant, only after you have agreed to share data with it.",
           "To keep the service secure, prevent abuse and fix problems."
         ]
       },
@@ -658,7 +658,10 @@
       {
         "title": "The AI assistant",
         "paragraphs": [
-          "When you use the assistant, your message and the calendar details it needs (for example events in the time range you asked about) are sent through our server to Google's Gemini API to produce a reply. Our server does not store conversations and does not log their content. The assistant can only propose creating, changing or deleting an event; nothing changes until you confirm. Do not enter information you do not want processed this way."
+          "The assistant is optional and is off until you agree. The first time you open it, and whenever you turn it back on in Settings → AI assistant, the app shows what is sent and to whom, and asks for your permission. Nothing is sent before you agree. You can withdraw at any time in Settings; this also clears the conversation from your device.",
+          "What is sent to Google: the messages you write to the assistant; when it needs your schedule, the title, time, location and calendar name of the events involved (up to 60 per request); the current date and time, your time zone and your app language. Not sent: event descriptions, attendees, meeting links, your name or email, or your sign-in details.",
+          "Who receives it and how it is protected: Google, through the Gemini API, via our server. We use the data only to produce your reply. Our server does not store conversations and does not log their content. Google processes the data under its Gemini API terms (https://ai.google.dev/gemini-api/terms). We use the Gemini API as a paid service, under which Google states that it does not use your prompts or responses to improve its products; it may keep them for a limited time for abuse detection and legal compliance.",
+          "The assistant can only propose creating, changing or deleting an event; nothing changes until you confirm. Do not enter information you do not want processed this way."
         ]
       },
       {
@@ -668,7 +671,7 @@
         ],
         "bullets": [
           "Supabase: hosting, database and authentication for your account and synced calendars.",
-          "Google: Sign in with Google and the Gemini API for the assistant.",
+          "Google: Sign in with Google, and the Gemini API for the assistant (only after you agree).",
           "Apple: Sign in with Apple.",
           "We may disclose information if the law requires it."
         ]

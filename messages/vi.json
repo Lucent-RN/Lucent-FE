@@ -627,7 +627,7 @@
           "Dữ liệu lịch: tên lịch và các sự kiện trong đó (tiêu đề, mô tả, địa điểm, giờ bắt đầu và kết thúc, người tham dự, liên kết họp, trạng thái bận/rảnh). Dữ liệu đến từ các lịch trên thiết bị của bạn, nếu bạn cho phép truy cập lịch, và từ các nguồn iCal bạn thêm.",
           "Liên kết nguồn iCal: địa chỉ bí mật bạn dán được lưu dạng mã hóa và không bao giờ hiển thị lại cho bạn hay người khác.",
           "Tùy chọn: ngày và giờ làm việc, khoảng đệm giữa các cuộc họp, nhắc nhở mặc định và múi giờ.",
-          "Trợ lý AI: tin nhắn bạn nhập và các chi tiết lịch cần thiết để trả lời.",
+          "Trợ lý AI (tùy chọn, chỉ sau khi bạn đồng ý): tin nhắn bạn nhập và, khi trợ lý cần xem lịch, tiêu đề, thời gian, địa điểm và tên lịch của các sự kiện liên quan. Các dữ liệu này được gửi tới Gemini API của Google; xem mục \"Trợ lý AI\" bên dưới.",
           "Dữ liệu kỹ thuật: mã phiên đăng nhập. Chúng tôi không thu thập mã định danh quảng cáo và không dùng SDK phân tích hay theo dõi."
         ]
       },
@@ -643,7 +643,7 @@
           "Hiển thị các lịch của bạn trên một dòng thời gian, trên điện thoại và trên web.",
           "Phát hiện trùng giờ, khoảng cách quá sát và sự kiện ngoài giờ làm việc, và gợi ý giờ phù hợp hơn.",
           "Lên lịch nhắc nhở và hiển thị widget trên màn hình chính.",
-          "Trả lời câu hỏi của bạn trong trợ lý AI.",
+          "Để trả lời câu hỏi của bạn trong trợ lý AI, chỉ sau khi bạn đã đồng ý chia sẻ dữ liệu cho nó.",
           "Giữ dịch vụ an toàn, ngăn chặn lạm dụng và khắc phục sự cố."
         ]
       },
@@ -658,7 +658,10 @@
       {
         "title": "Trợ lý AI",
         "paragraphs": [
-          "Khi dùng trợ lý, tin nhắn của bạn và các chi tiết lịch nó cần (ví dụ các sự kiện trong khoảng thời gian bạn hỏi) được gửi qua máy chủ của chúng tôi tới Gemini API của Google để tạo câu trả lời. Máy chủ của chúng tôi không lưu cuộc trò chuyện và không ghi lại nội dung. Trợ lý chỉ có thể đề xuất tạo, sửa hoặc xóa sự kiện; không có gì thay đổi cho đến khi bạn xác nhận. Đừng nhập thông tin mà bạn không muốn được xử lý theo cách này."
+          "Trợ lý là tùy chọn và tắt cho tới khi bạn đồng ý. Lần đầu bạn mở nó, và mỗi khi bật lại trong Cài đặt → Trợ lý AI, app sẽ cho biết dữ liệu nào được gửi, gửi cho ai và xin phép bạn. Không có gì được gửi trước khi bạn đồng ý. Bạn có thể rút lại bất cứ lúc nào trong Cài đặt; việc này cũng xóa cuộc trò chuyện khỏi thiết bị.",
+          "Dữ liệu gửi tới Google: tin nhắn bạn viết cho trợ lý; khi cần xem lịch, tiêu đề, thời gian, địa điểm và tên lịch của các sự kiện liên quan (tối đa 60 mỗi yêu cầu); ngày giờ hiện tại, múi giờ và ngôn ngữ của app. Không gửi: mô tả sự kiện, người tham dự, đường dẫn cuộc họp, tên hoặc email của bạn, thông tin đăng nhập.",
+          "Ai nhận và được bảo vệ thế nào: Google, thông qua Gemini API, qua máy chủ của chúng tôi. Chúng tôi chỉ dùng dữ liệu để tạo câu trả lời. Máy chủ không lưu cuộc trò chuyện và không ghi nội dung vào nhật ký. Google xử lý dữ liệu theo điều khoản Gemini API (https://ai.google.dev/gemini-api/terms). Chúng tôi dùng Gemini API dưới dạng dịch vụ trả phí; theo đó Google nêu rằng không dùng câu hỏi và câu trả lời của bạn để cải tiến sản phẩm của họ, và có thể lưu trong thời gian giới hạn để phát hiện lạm dụng và tuân thủ pháp luật.",
+          "Trợ lý chỉ có thể đề xuất tạo, sửa hoặc xóa sự kiện; không có gì thay đổi cho đến khi bạn xác nhận. Đừng nhập thông tin bạn không muốn được xử lý theo cách này."
         ]
       },
       {
@@ -668,7 +671,7 @@
         ],
         "bullets": [
           "Supabase: lưu trữ, cơ sở dữ liệu và xác thực cho tài khoản và lịch đã đồng bộ của bạn.",
-          "Google: Đăng nhập bằng Google và Gemini API cho trợ lý.",
+          "Google: Đăng nhập bằng Google, và Gemini API cho trợ lý (chỉ sau khi bạn đồng ý).",
           "Apple: Đăng nhập bằng Apple.",
           "Chúng tôi có thể tiết lộ thông tin nếu pháp luật yêu cầu."
         ]
